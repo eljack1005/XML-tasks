@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <xs:element name="family">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="grandparents" type="grandparentsType"/>
+                <xs:element name="UNCLE_family" type="uncleFamilyType"/>
+                <xs:element name="AUNT_family" type="auntFamilyType"/>
+                <xs:element name="MY_family" type="myFamilyType"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:complexType name="grandparentsType">
+        <xs:sequence>
+            <xs:element name="grandFather" type="xs:string"/>
+            <xs:element name="grandMother" type="xs:string"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="childrenType">
+        <xs:sequence>
+            <xs:element name="son" type="xs:string" minOccurs="0" maxOccurs="unbounded"/>
+            <xs:element name="daughter" type="xs:string" minOccurs="0" maxOccurs="unbounded"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <xs:complexType name="uncleFamilyType">
+        <xs:sequence>
+            <xs:element name="husband" type="xs:string"/>
+            <xs:element name="wife" type="xs:string"/>
+            <xs:element name="children" type="childrenType"/>
+        </xs:sequence>
+        <xs:attribute name="count" type="xs:string" use="required"/>
+    </xs:complexType>
+
+    <xs:complexType name="auntFamilyType">
+        <xs:sequence>
+            <xs:element name="husband" type="xs:string"/>
+            <xs:element name="wife" type="xs:string"/>
+            <xs:element name="children" type="childrenType"/>
+        </xs:sequence>
+        <xs:attribute name="count" type="xs:string" use="required"/>
+    </xs:complexType>
+
+    <xs:complexType name="myFamilyType">
+        <xs:sequence>
+            <xs:element name="father" type="xs:string"/>
+            <xs:element name="Mother" type="xs:string"/>
+            <xs:element name="children" type="childrenType"/>
+        </xs:sequence>
+        <xs:attribute name="count" type="xs:string" use="required"/>
+    </xs:complexType>
+
+</xs:schema>

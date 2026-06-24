@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE TVSCHEDULE SYSTEM "TV.dtd">
+
+<TVSCHEDULE NAME="My Schedule">
+    <CHANNEL CHAN="1">
+        <BANNER>Channel 1</BANNER>
+        <DAY>
+            <DATE>2026-05-10</DATE>
+            <PROGRAMSLOT>
+                <TIME>08:00</TIME>
+                <TITLE>chef elsherbiny</TITLE>
+            </PROGRAMSLOT>
+        </DAY>
+    </CHANNEL>
+</TVSCHEDULE>

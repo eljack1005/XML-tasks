@@ -1,0 +1,36 @@
+CATALOG {
+    display: block;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+CD {
+    display: block;
+    border: 1px solid #ccc;
+    background-color: white;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+
+TITLE {
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    color: navy;
+}
+
+ARTIST {
+    display: block;
+    font-style: italic;
+    color: #444;
+}
+
+COUNTRY,
+COMPANY,
+PRICE,
+YEAR {
+    display: block;
+    margin-left: 15px;
+}

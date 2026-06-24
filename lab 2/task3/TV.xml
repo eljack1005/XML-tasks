@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<TVSCHEDULE
+    NAME="My Schedule"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="TV.xsd">
+
+    <CHANNEL CHAN="1">
+        <BANNER>Channel 1</BANNER>
+
+        <DAY>
+            <DATE>2026-05-10</DATE>
+
+            <PROGRAMSLOT>
+                <TIME>08:00</TIME>
+                <TITLE>chef elsherbiny</TITLE>
+                <DESCRIPTION>kol youm</DESCRIPTION>
+            </PROGRAMSLOT>
+
+        </DAY>
+    </CHANNEL>
+
+</TVSCHEDULE>

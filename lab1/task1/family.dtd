@@ -1,0 +1,22 @@
+<!ELEMENT family (grandparents, UNCLE_family, AUNT_family, MY_family)>
+
+<!ELEMENT grandparents (grandFather, grandMother)>
+<!ELEMENT grandFather (#PCDATA)>
+<!ELEMENT grandMother (#PCDATA)>
+
+<!ELEMENT UNCLE_family (husband, wife, children)>
+<!ELEMENT AUNT_family (husband, wife, children)>
+<!ELEMENT MY_family (father, Mother, children)>
+
+<!ELEMENT husband (#PCDATA)>
+<!ELEMENT wife (#PCDATA)>
+<!ELEMENT father (#PCDATA)>
+<!ELEMENT Mother (#PCDATA)>
+
+<!ELEMENT children (son*, daughter*)>
+<!ELEMENT son (#PCDATA)>
+<!ELEMENT daughter (#PCDATA)>
+
+<!ATTLIST UNCLE_family count CDATA #REQUIRED>
+<!ATTLIST AUNT_family count CDATA #REQUIRED>
+<!ATTLIST MY_family count CDATA #REQUIRED>

@@ -1,0 +1,65 @@
+family {
+    display: block;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    padding: 20px;
+}
+
+grandparents,
+UNCLE_family,
+AUNT_family,
+MY_family {
+    display: block;
+    background: white;
+    border: 1px solid #ccc;
+    margin: 15px 0;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+grandparents {
+    border-left: 5px solid darkgreen;
+}
+
+UNCLE_family {
+    border-left: 5px solid steelblue;
+}
+
+AUNT_family {
+    border-left: 5px solid purple;
+}
+
+MY_family {
+    border-left: 5px solid darkred;
+}
+
+grandFather,
+grandMother,
+husband,
+wife,
+father,
+Mother {
+    display: block;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+children {
+    display: block;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+son,
+daughter {
+    display: block;
+    margin: 3px 0;
+}
+
+son::before {
+    content: " Son: ";
+}
+
+daughter::before {
+    content: " Daughter: ";
+}

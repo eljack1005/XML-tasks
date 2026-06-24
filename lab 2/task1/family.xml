@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="family.css"?>
+
+<family
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="family.xsd">
+
+    <grandparents>
+        <grandFather>Mohamed Rady</grandFather>
+        <grandMother>samiha</grandMother>
+    </grandparents>
+
+    <UNCLE_family count="4">
+        <husband>tarek</husband>
+        <wife>doha</wife>
+        <children>
+            <son>mohamed</son>
+            <son>Omar</son>
+        </children>
+    </UNCLE_family>
+
+    <AUNT_family count="4">
+        <husband>ayman</husband>
+        <wife>hala</wife>
+        <children>
+            <son>ahmed</son>
+            <daughter>haidi</daughter>
+        </children>
+    </AUNT_family>
+
+    <MY_family count="5">
+        <father>Hesham</father>
+        <Mother>E</Mother>
+        <children>
+            <son>ana</son>
+            <son>mohamed</son>
+            <daughter>Mona</daughter>
+        </children>
+    </MY_family>
+
+</family>
